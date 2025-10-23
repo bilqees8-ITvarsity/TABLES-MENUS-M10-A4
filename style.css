@@ -1,38 +1,72 @@
-
-.gallery img{
-    width: 100%;
+body {
+    font-family: 'Poppins' , Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #f8f9fa);
+    background-size: 400% 400%;
+    margin: 0;
+    padding: 40px;
+    text-align: center;
+    color: #333;
 }
-
-h2{
-    font-family: Impact, fantasy;
-    font-size: 20px;
-    font-style: italic;
-    color: cornflowerblue;
+@keyframes gradientMove {
+    0% { background-position: 0% 50%;}
+    50% { background-position: 100% 50%;}
+    100% { background-position: 0% 50%;}
 }
-
-p{
-    font-family: Helvetica, sans-serif;
+h1 {
+    color: #fff;
+    background-color: black;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 25px;
+    font-size: 2.5em;
+    font-weight: 700;
+    letetr-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba (0,0,0,0.1);
 }
-
-#menu{
-    width: 100%;
-    height: 40px;
-    background-color: #8bc34a;
-    padding-top: 12px;
+table {
+    width: 90%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    background: #fff;
+    border: 4px solid #8e2de2;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba (0,0,0,0.15);
+    animation: fadeIn 1.2s ease;
 }
-
-#menu a{
-    color: #ffffff;
-    font-family: Helvetica, sans-serif;
-    font-size: 18px;
-    text-decoration: none;
-    font-weight: 800;
-    
-    padding-left: 20px;
-    padding-right: 20px;
-    
+th {
+    background-color: #1976d2;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 14px;
+    font-size: 14px;
 }
-
-#menu a:hover{
-    color: #5077bd;
+td {
+    padding: 12px;
+    border: 1px solid #8e2de2;
+    color: #333;
+}
+tr:nth-child(even) {
+    background-color: #f3f7;
+}
+tr:nth-child(odd) {
+    background: #fff;
+}
+tr hover {
+    background-color: #ffe0f0;
+    transform: scale(1.02);
+    transition: all 0.3s ease;
+}
+@media (max-width: 700px) {
+    table {
+        width: 100;
+        font-size: 12px;
+    }
+    th, td {
+        padding: 8px;
+    }
+    h1 {
+        font-size:1.8em;
+    }
 }
